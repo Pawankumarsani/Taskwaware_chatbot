@@ -1,0 +1,8 @@
+langchain
+litellm
+langchain-litellm
+langchain-community
+langchain-groq
+langchain-sarvam
+langchain-google-genai
+python-dotenv
